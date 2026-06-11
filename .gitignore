@@ -1,0 +1,11 @@
+# Binaries
+/bin/
+/server
+*.exe
+
+# Env files
+.env
+
+# IDE
+.idea/
+.vscode/
