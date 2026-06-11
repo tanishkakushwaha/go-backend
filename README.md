@@ -58,7 +58,7 @@ go run ./cmd/server
 | Variable | Default | Description |
 | --- | --- | --- |
 | `PORT` | `8080` | HTTP listen port |
-| `DATABASE_URL` | `postgres://postgres:postgres@localhost:5432/usersdb?sslmode=disable` | PostgreSQL connection string |
+| `DATABASE_URL` | `postgres://postgres:postgres@localhost:5433/usersdb?sslmode=disable` | PostgreSQL connection string (the compose db maps to host port 5433) |
 | `APP_ENV` | `development` | `development` = console logs, otherwise JSON logs |
 
 ## API Endpoints
